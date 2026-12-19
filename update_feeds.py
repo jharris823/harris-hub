@@ -1,8 +1,7 @@
-"""Harris Hub v2.2: scholarly discoveries and public news; no eBay API or listing storage."""
+"""Harris Hub v2.2.1: scholarly discoveries and public news; no eBay API or listing storage."""
 import datetime as dt
 import html
 import json
-import os
 import re
 import time
 import urllib.error
@@ -13,7 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / 'data' / 'feeds.json'
-HEADERS = {'User-Agent':'HarrisHub/2.1 (personal noncommercial discovery; contact via GitHub repo)', 'Accept':'application/json, application/rss+xml, application/xml, text/xml, */*'}
+HEADERS = {'User-Agent':'HarrisHub/2.2.1 (personal noncommercial discovery; contact via GitHub repo)', 'Accept':'application/json, application/rss+xml, application/xml, text/xml, */*'}
 QUERIES = {
  'comics':['Golden Age comic books auction Batman Wonder Woman','comic book collecting vintage price guide'],
  'research':['global health politics health policy governance','health technology assessment policy diffusion','Thailand health policy universal coverage'],
@@ -64,12 +63,16 @@ def openalex():
   params=urllib.parse.urlencode({'search':topic,'filter':'from_publication_date:'+cutoff,'per_page':12,'sort':'publication_date:desc'})
   data=get('https://api.openalex.org/works?'+params,tries=1)
   if not data:continue
-  try:works=json.loads(data).get('results',[])
+  try:
+   payload=json.loads(data)
+   works=payload.get('results',[]) if isinstance(payload, dict) else []
   except (ValueError,TypeError):continue
+  if not isinstance(works,list):continue
   for w in works:
+   if not isinstance(w,dict):continue
    title=w.get('title') or '';url=w.get('doi') or (w.get('best_oa_location') or {}).get('landing_page_url') or w.get('id')
    if not (title and isinstance(url,str) and url.startswith('https://')):continue
-   authors=', '.join(a.get('author',{}).get('display_name','') for a in w.get('authorships',[])[:4])
+   authors=', '.join(a.get('author',{}).get('display_name','') for a in (w.get('authorships') or [])[:4] if isinstance(a,dict) and isinstance(a.get('author'),dict))
    out.append({'id':w.get('id'),'title':title[:220],'url':url,'source':'OpenAlex','authors':authors[:160], 'date':w.get('publication_date',''), 'why':'Research match: '+topic, 'summary':abstract_text(w.get('abstract_inverted_index')),'kind':'publication','score':40})
   time.sleep(.35)
  return out
@@ -90,9 +93,17 @@ def main():
  papers=unique(openalex(),45)
  if papers:discoveries['research']=papers
  else:print('Keeping previous scholarly discoveries')
- listings=unique(ebay_listings(),45)
- if listings:discoveries['comics']=listings
- else:print('Keeping previous listings if any; verify availability before buying')
+ # Marketplace searches are now direct links only. No eBay API requests.
+ discoveries.pop('comics', None)
+ for key, records in list(discoveries.items()):
+  if isinstance(records, list):
+   discoveries[key] = [
+    item for item in records if isinstance(item, dict)
+    and not str(item.get('source', '')).lower().startswith('ebay')
+    and not str(item.get('id', '')).lower().startswith('ebay:')
+    and item.get('kind') != 'listing'
+   ]
+ print('eBay API disabled; no marketplace listings stored.')
  feeds={};fresh=bool(papers)
  for category,queries in QUERIES.items():
   items=[]
@@ -104,7 +115,10 @@ def main():
  if not fresh and not any(feeds.values()) and not any(discoveries.values()):raise RuntimeError('No available sources and no previous data')
  stamp=dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%d %H:%M UTC') if fresh else previous.get('updated','')
  OUT.parent.mkdir(parents=True,exist_ok=True)
- OUT.write_text(json.dumps({'updated':stamp,'feeds':feeds,'discoveries':discoveries},indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
+ # Write atomically so an interrupted write cannot corrupt the existing file.
+ temp=OUT.with_suffix('.json.tmp')
+ temp.write_text(json.dumps({'updated':stamp,'feeds':feeds,'discoveries':discoveries},indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
+ temp.replace(OUT)
  print('Discovery counts:',{k:len(v) for k,v in discoveries.items()})
 
 if __name__=='__main__':main()
