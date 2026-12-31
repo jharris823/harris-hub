@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 23:05 UTC",
+  "updated": "2026-12-31 18:40 UTC",
   "feeds": {
     "comics": [
       {
@@ -185,16 +185,16 @@
         "date": "Fri, 27 Sep 2024 07:00:00 GMT"
       },
       {
-        "title": "The Governors Public Health Alliance May Represent a Major Shift in Governance - Carnegie Endowment for International Peace",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNFJ4MXJRVzMzQ1ZyZnFmU1BpZFhBOFQzMkFxNUw3TDlhNi1uVlI2UTlXRy1NSGRwZWN4dU15MENnS3ZzdGVaSGZRTnBNS2x3ZHRjVHR3NGhsQ0RSUEE3bzEzU25yOG5pWjh4MjE5cXZ1eUNUMVpPbWx3ZWo1QW1JQTNLcGJJVWpUeklRdDZEUndLQWthcmtxYk9qRXRzY3RkdVNpeHByRmx1WmpURHc?oc=5",
-        "source": "Google News",
-        "date": "Thu, 13 Nov 2025 08:00:00 GMT"
-      },
-      {
         "title": "How Politics Influence Global Health - Partners In Health",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GMGRVeURXelFBbFp2RS1WQ2o5UFM5YW1veTJjSkl0TExFMHpsdVU5bm1HMjYxZ3E1bEh2OE1sbGZsV2xKMXBEWjZkQ3hMRTRMT091NzI3dy12V21FOUVGcVI0d3JBWllaVXF5Y0Z0bW9UZw?oc=5",
         "source": "Google News",
         "date": "Fri, 18 Oct 2024 07:00:00 GMT"
+      },
+      {
+        "title": "Researchers Dispute US Government's Upbeat Data About PEPFAR’s Impact On HIV - Health Policy Watch",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdmdqaWt1VTNXeVpjLXotX2VlTjhrNS1iUDcyakZkTUYtT0ZscXZ2bm1aU29EemNZVnNzc0twWU5ITDhGN3dkdWhqSDN6MDBqbmNjeWNZT21oZ0FNUzZyX3RQTmhFcUZyLUpnaTNsNlV1V1FRU04xTWFaWnNxRTdMT3JuV2R0TjdqeXJEaWhGbFNyTFE5VFpabUVvakVjVUhvX3FoWFFhekV5U1U?oc=5",
+        "source": "Google News",
+        "date": "Wed, 22 Apr 2026 07:00:00 GMT"
       },
       {
         "title": "Pharmaceutical value under uncertainty: a theory of reproducible therapeutic surplus - Frontiers",
@@ -253,22 +253,10 @@
         "date": "Sat, 28 Nov 2026 08:00:00 GMT"
       },
       {
-        "title": "All of the Cancelled and Ending Sci Fi and Fantasy Shows from the 2025-26 Season (So Far) - Cancelled Sci Fi",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZDlkVWlHWDNUUjM2LURSRVllWGcwRFZlcWxzenVZMTRLMzlOU1F3dWFjNWRtOWRVV1pzTHhZUkZEM05naUVDdXlyOXpINWFCVGMtN2wzZ19DR1NVeU9RT25Kc0tSbTVrN3ZNQzJ4NVJIUnhEalVzS2dMM0ZhT0xjUDdYNTBDcEZrNU1tazF2Z1hELTJDZXMwZk1QMGwwUWsySXpXTUFQdklVYUU4UDBYVzlPRXBFWEVINk0tc3pDd1pEVGp0UXdGQmdn0gHKAUFVX3lxTE1kOWRVaUdYM1RSMzYtRFJFWWVYZzBEVmVxbHN6dVkxNEszOU5TUXd1YWM1ZG05ZFVXWnNMeFlSRkQzTmdpRUN1eXI5ekg1YUJUYy03bDNnX0NHU1V5T1FPbkpzS1JtNWs3dk1DMng1UkhSeERqVXNLZ0wzRmFPTGNQN1g1MENwRms1TW1rMXZnWEQtMkNlczBmTVAwbDBRazJJeldNQVB2SVVhRThQMFhXOU9FcEVYRUg2TS1zekN3WkRUanRRd0ZCZ2c?oc=5",
+        "title": "Apple TV's Renewed 99% RT Sci-Fi Series Succeeded At An Impossible Task - ScreenRant",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwNXNYQ0VhMnJEcjJnVkFVOXVQei1Ia0VHak96S3I1dnlNdGVLVkNmVFg1UWU3eUNGX1B2NXlmbTVEVXBrV3FPZzVzUWZRWUptb2ZNNHBlLVdFV0JTV0JXN2dKNUw4TXJBWENfdnpER0pUVDVz?oc=5",
         "source": "Google News",
-        "date": "Fri, 22 May 2026 07:00:00 GMT"
-      },
-      {
-        "title": "Apple TV's 5-Part Sci-Fi Show Is So Good, It's Already Renewed For Season 6 And Has A Spinoff - ScreenRant",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWxzTkRHZktvOVZZN2JZN0dITTdYdmU5dkFfdU9JU2hsUzlrRnpqV3BCMmRTUXVyaUtxWTd5OVVjb1RIUkVvb1Joa3h0VDRKZjBFdktWUlpqMFN2QWRLU0UzclRyYlkwVVpKOElvaklDOC0ydGUwXzNYS2dFampZWUc1Y2ZnTXpkRWc?oc=5",
-        "source": "Google News",
-        "date": "Tue, 09 Jun 2026 07:00:00 GMT"
-      },
-      {
-        "title": "Apple TV's Sci-fi Masterpiece Officially Renewed for Another Season (But There's Bad News) - ComicBook.com",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLUpOSXkxNGl5cGFLQXFHVHc3WTlWME93ZTV2alMxQ3o0bGNnUl91NkJiQUhESWRPd1k3N0pkUEV4dzZXNExJYWtlRGFEc0lIWlN3eGVWQlJRc08zRmxnRHdJNzU0N2haT1htMlhBUmZmeDhuUWJLNWx2WDMwUDRUbmNlT3kwWlZndXItM3ZRbFBDc3dYWS1VUllHaHN6Y3hRV01NcXVHLWwwRFh4UVl3LTFteHhtemstSWJXWTNsb00?oc=5",
-        "source": "Google News",
-        "date": "Tue, 24 Mar 2026 07:00:00 GMT"
+        "date": "Wed, 19 Aug 2026 07:00:00 GMT"
       },
       {
         "title": "Severance Season 3 Officially Enters Production at Apple TV! - Scified",
@@ -277,22 +265,22 @@
         "date": "Tue, 28 Jul 2026 07:00:00 GMT"
       },
       {
-        "title": "Apple TV's Masterpiece Dystopian Sci-Fi Series Is So Good, It's Already Renewed For 2 More Seasons - ScreenRant",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GY1UxNzZZWFlhVWRxdWwwdUNTNXIycDJUYjctblh0eU1FcGY2NVhrY1RXczNVd2Q0WWZkaFlLWHpHM2tRZDJDb3BwTzNHa1lTT3RwTDduS3FGQzUyZmtjYnFMaHpIeXZ3SHZnNkxnUV92aWVIUko4R25TdDM?oc=5",
+        "title": "All of the Cancelled and Ending Sci Fi and Fantasy Shows from the 2025-26 Season (So Far) - Cancelled Sci Fi",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZDlkVWlHWDNUUjM2LURSRVllWGcwRFZlcWxzenVZMTRLMzlOU1F3dWFjNWRtOWRVV1pzTHhZUkZEM05naUVDdXlyOXpINWFCVGMtN2wzZ19DR1NVeU9RT25Kc0tSbTVrN3ZNQzJ4NVJIUnhEalVzS2dMM0ZhT0xjUDdYNTBDcEZrNU1tazF2Z1hELTJDZXMwZk1QMGwwUWsySXpXTUFQdklVYUU4UDBYVzlPRXBFWEVINk0tc3pDd1pEVGp0UXdGQmdn0gHKAUFVX3lxTE1kOWRVaUdYM1RSMzYtRFJFWWVYZzBEVmVxbHN6dVkxNEszOU5TUXd1YWM1ZG05ZFVXWnNMeFlSRkQzTmdpRUN1eXI5ekg1YUJUYy03bDNnX0NHU1V5T1FPbkpzS1JtNWs3dk1DMng1UkhSeERqVXNLZ0wzRmFPTGNQN1g1MENwRms1TW1rMXZnWEQtMkNlczBmTVAwbDBRazJJeldNQVB2SVVhRThQMFhXOU9FcEVYRUg2TS1zekN3WkRUanRRd0ZCZ2c?oc=5",
         "source": "Google News",
-        "date": "Mon, 25 May 2026 07:00:00 GMT"
+        "date": "Fri, 22 May 2026 07:00:00 GMT"
       },
       {
-        "title": "Silo: Season Three; Apple TV Unveils Premiere Date, Teaser & First Photos for Sci-fi Series’ Return - TV Series Finale",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRjBsSThXa0RRNExyRGh6dk1ZLXpjdURnNXdPcEVGc3NGM2pMTFNzcXptSmEwbUVmYnJSV243aHg0bHhHQklZOFJOSXlTNWFGWllUWlV2VjVrb2tUTTRCWFFOQlhabm9XUDctcTZwTHdUQkRKN2Y4TUFUSFhSZU5mV0FPVXo4cmRzU21hcVZBZkVBbl9WVlcwWXU2Tkw3M09JYURGUjVEVWRqVGNqOE9SSjFXcXFFSXhhREZDWGVVdFJoVElfR3ZBd9IBzgFBVV95cUxPUHVQemxnZ2ptRUlmUWM0ZmxnUnFid3FmTXBvQTZPZDc2V243RXZaUFlLRW5vbWJPSE81czRmSEFXYzlMN1c2SWpHNEVSQzRvck5ERGNHb3ZPSFpZQ3hSVWltOW9idmZpUVpaX3YwZHV3eU16amREaEhuRzFBMTFmWlYzNENoZFM1VTFDU2t0OVVfS1BxeVRKaDZNZm1iUWlrRDNkT0ZQc0l1NFN2dkE1UjNhcDQ4b2RlMThvWGI0VzlsWDRnaWNTekl1UkNRdw?oc=5",
+        "title": "Apple TV's Sci-fi Masterpiece Officially Renewed for Another Season (But There's Bad News) - ComicBook.com",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLUpOSXkxNGl5cGFLQXFHVHc3WTlWME93ZTV2alMxQ3o0bGNnUl91NkJiQUhESWRPd1k3N0pkUEV4dzZXNExJYWtlRGFEc0lIWlN3eGVWQlJRc08zRmxnRHdJNzU0N2haT1htMlhBUmZmeDhuUWJLNWx2WDMwUDRUbmNlT3kwWlZndXItM3ZRbFBDc3dYWS1VUllHaHN6Y3hRV01NcXVHLWwwRFh4UVl3LTFteHhtemstSWJXWTNsb00?oc=5",
         "source": "Google News",
-        "date": "Wed, 22 Apr 2026 07:00:00 GMT"
+        "date": "Tue, 24 Mar 2026 07:00:00 GMT"
       },
       {
-        "title": "Apple TV's Renewed 99% RT Sci-Fi Series Succeeded At An Impossible Task - ScreenRant",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwNXNYQ0VhMnJEcjJnVkFVOXVQei1Ia0VHak96S3I1dnlNdGVLVkNmVFg1UWU3eUNGX1B2NXlmbTVEVXBrV3FPZzVzUWZRWUptb2ZNNHBlLVdFV0JTV0JXN2dKNUw4TXJBWENfdnpER0pUVDVz?oc=5",
+        "title": "Apple TV's 5-Part Sci-Fi Show Is So Good, It's Already Renewed For Season 6 And Has A Spinoff - ScreenRant",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWxzTkRHZktvOVZZN2JZN0dITTdYdmU5dkFfdU9JU2hsUzlrRnpqV3BCMmRTUXVyaUtxWTd5OVVjb1RIUkVvb1Joa3h0VDRKZjBFdktWUlpqMFN2QWRLU0UzclRyYlkwVVpKOElvaklDOC0ydGUwXzNYS2dFampZWUc1Y2ZnTXpkRWc?oc=5",
         "source": "Google News",
-        "date": "Wed, 19 Aug 2026 07:00:00 GMT"
+        "date": "Tue, 09 Jun 2026 07:00:00 GMT"
       },
       {
         "title": "‘From’ Sci-fi Horror Series Renewed For Season 2 By Epix - Deadline",
@@ -313,16 +301,46 @@
         "date": "Wed, 22 Oct 2025 07:00:00 GMT"
       },
       {
-        "title": "More Missions to Come! SYFY's The Ark Renewed for Season 3 - Everything to Know - SYFY",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qLXdMVTFrenFabWtDU0tIVGI5OXZKYnZhZFNGOWFOeFF0cGotblVwaWEycHBxNGRfS0tkSEtybURtTGtXVDlBcXBqLUVyb3FwSjREakZmSVIybTF6bEdtUGNsNjNMU09paGxoTTFMemVXc05ENkE?oc=5",
+        "title": "'Avatar: Seven Havens' renewed for Seasons 3 and 4 on Paramount+ - Mashable",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaEgwNnFISGVpTzRpSEFsSUhHNzVHb0FCcFBDaVEwWlpzLUFWYjlwUktYMURGY3p4dUhTZWVYZlJ3M1VuOVJNRE5WT0dlTVhhZ3hUcDNlRDQ5cmM5T2NselkwVzd3WVB2d1ZVRzNack1tbjZnbFZMSzBfYmtMdUxkbDRiQQ?oc=5",
         "source": "Google News",
-        "date": "Wed, 05 Mar 2025 08:00:00 GMT"
+        "date": "Fri, 09 Oct 2026 07:00:00 GMT"
+      },
+      {
+        "title": "Apple TV's Masterpiece Dystopian Sci-Fi Series Is So Good, It's Already Renewed For 2 More Seasons - ScreenRant",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GY1UxNzZZWFlhVWRxdWwwdUNTNXIycDJUYjctblh0eU1FcGY2NVhrY1RXczNVd2Q0WWZkaFlLWHpHM2tRZDJDb3BwTzNHa1lTT3RwTDduS3FGQzUyZmtjYnFMaHpIeXZ3SHZnNkxnUV92aWVIUko4R25TdDM?oc=5",
+        "source": "Google News",
+        "date": "Mon, 25 May 2026 07:00:00 GMT"
+      },
+      {
+        "title": "All the sci-fi and fantasy shows confirmed for 2026 (so far) - Winter is Coming",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mcXY3MnVWVGtxZEc4Y0Z3aTc3V1RGQjlQYVFDOE43VTZLZGhjelk5T3dFT3ZYU0tDUXdRUnZXUDVqNUY1c3EwOFM5eTJGaHp6Q0dFcUJFTllXZWJJbC1EMFVEV3JiX3J2Uy1yQTBxV0VTLVFk?oc=5",
+        "source": "Google News",
+        "date": "Thu, 21 Aug 2025 07:00:00 GMT"
       },
       {
         "title": "The 10 Best Sci-Fi Books of 2026, Ranked - MovieWeb",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EdC1aYi1vOUt6X19QY3hPVXo3X2dxTWJYN29LQU01cmY1WG5qU2o1UEZzS1F4VnBWcXdRajdNVjBDRWlGM1J1WUtzNk5pZW1qZVdBY05mek1rZw?oc=5",
         "source": "Google News",
         "date": "Thu, 24 Dec 2026 21:00:16 GMT"
+      },
+      {
+        "title": "8 Best Post-Apocalyptic Books of All Time - Collider",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fb1U5c3VrM2ZNLVZjUThmZ1czLUZENXRFYkdwNHdrSDg3X0x3NFVHd0dqRFM4UjhTSnRtQ0pBQVEwQkFXTjJmbUR5ZU5jRXoxZENKRXZTMUZPYk5rVWowMkp1Q3NBcVVweDJZeWFGRy1DSlE?oc=5",
+        "source": "Google News",
+        "date": "Sat, 27 Jun 2026 07:00:00 GMT"
+      },
+      {
+        "title": "The best new science-fiction books of June 2026 include novels from Adrian Tchaikovsky and M. John Harrison - New Scientist",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU0psazRybHJBTG1SSG53QlNoXzVuVFdyNEZrNEhIVkhpblltdFBlYjFNeV8tWWhpNVBNcDZzYXBLZ1BCUm9IamtEdjRCOC1oUFR3OGVjUXV0bklyNURDNGdObXVIRzNhT3hmazZNTTk2UHlLSklmVUpBZnQ4bkpzTGs4SkZ6OXFZNTBiS1lzMnBRODZnWFlwbA?oc=5",
+        "source": "Google News",
+        "date": "Sat, 30 May 2026 07:00:00 GMT"
+      },
+      {
+        "title": "These Science Fiction Novels Will Take You on an Epic Journey (Published 2025) - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83bUQySlRtbE1qMkdUUFJJaWpyQzRFM29uTG9FYjFzV19HMkI3OC0yb0pLMWxWNk9pTlV0enc3U1FfOGVhVU00N2txZExQS2ZzMjZ1ckFWV2dUVFVtLW80NFB2SGRCQTZLYU4weUdwWWRHX0tXZmc?oc=5",
+        "source": "Google News",
+        "date": "Thu, 01 Jan 1970 00:00:00 GMT"
       },
       {
         "title": "Apocalyptic sci-fi novel 'The End of Everything' wins this year's Booker Prize - NPR",
@@ -337,34 +355,16 @@
         "date": "Sat, 19 Dec 2026 08:00:00 GMT"
       },
       {
-        "title": "The 8 Best Sci-Fi Horror Books of All Time, Ranked - Collider",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WZW1tX0I0UzBNNFJacnh2ZEtwbzVxQ3B0S21odzZUalRiNnM4U1RrUHZpeVFVQlg4TDR6akhtVjlKZGxVSVFtZTZJN3Y5c0xSU2RKRlZ0V0d2S1c5OFp5eXJxXzNvUnF2bHRSS3pSSQ?oc=5",
-        "source": "Google News",
-        "date": "Sat, 31 Oct 2026 07:00:00 GMT"
-      },
-      {
-        "title": "11 of the Best Books Out in November - Book Riot",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94b2w4cjgtNzZJQ0ZtOWFZYmxRcFN4bFFzSTZ3MlVYcWlfRWdXQTZzSHZsME9ka20ySDB0YWlISldTSkJwa2phMTVtd2pJTFo0VHhzbnlseVkxNVZqS3pF?oc=5",
-        "source": "Google News",
-        "date": "Tue, 03 Nov 2026 08:00:00 GMT"
-      },
-      {
-        "title": "I reread The Road 20 years on. It was even more devastating - New Scientist",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdmlpeHcwZnVVX1YydXdCd3lEWThQLW01bHQzcXVJNnJ6ZkxkeXBYcWdKalpONDlPdTg3WjdFS2RhMFRrdmg4M1dNY1BCUWptb3RwbVVwbER0a2FiTXp1R2FhMmtWRWlHdzZYNDZiUFNUMGJHckotVWMySWQyZnd6X3JQeVZhOGRSRE5mNzQ1UEZoWVRrOG1LaXBJQlprempPNzgzaE5QTQ?oc=5",
-        "source": "Google News",
-        "date": "Wed, 12 Aug 2026 07:00:00 GMT"
-      },
-      {
         "title": "‘The End of Everything’ Becomes First Sci-Fi Novel to Win Booker Prize - Gizmodo",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUTFtS1V6YUd5MVhMaXphZWZBSmFkSGdhclVuVHllajlGbUR5SzlTdmpUOTBrYVdLMFN6X3Y0V2NQZ09qRlR5UU5pZWNobmpFWTlHbFE4aFBMMEZXdU5aczZWWjJ4YUU2MlpVcnJkaWRaQlJmQ0tDMGk5eFVjbXZDYXdCSGZTWTNTZVdkTGN2TnlycDBDNTE2bEl3X3RpRU50?oc=5",
         "source": "Google News",
         "date": "Mon, 09 Nov 2026 08:00:00 GMT"
       },
       {
-        "title": "'Chimera Skin' Book Review: Johnny Compton's Skin-Crawling, Post-Apocalyptic Sci-fi Horror - Bloody Disgusting",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ1NERjg2U2JwR1FWc1RaR241YkpPS3NpOE16YW1XbFI3aVhMYWl1RzI1eUNvbWx6dndFWHBjMTc2U04zS1hwMjF5Y29NUEtnU0lIeE9XakpqRGYxNXVWVGhxUDBLRFJwSnRKcmFHTWVFOVU2bURfeV96VlpJbW9NS2p2djZrZXptb1lvMEluWlRCdWgyaFItMzAxaF9FcWs1Mkg5a0N3dWRiN19WdHVEY2lEREJvbXdKZkl2bVRfZlhHNWtySEJPQlBGT1c?oc=5",
+        "title": "2026 Booker Prize goes to post-apocalyptic, sci-fi novel The End of Everything - CBC",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa01weURhbEtaX21mY0tGN1BPMTl4QkxyaE9WN0VlMVRYNXJTckJmVHNMc1NfSGFkd1BoUzFMN3RhdlppQ1NqN0Z4Wl94TDBqRTZyLW5HQ2FGTW5wSi13NHBwX1JWVWhxbjdpZDhRT0stTnk2ZFA1MjZ3NC13QUlBM1pua2FtSUYtaXlrNnh2V1pyQkR6?oc=5",
         "source": "Google News",
-        "date": "Wed, 04 Nov 2026 08:00:00 GMT"
+        "date": "Mon, 09 Nov 2026 08:00:00 GMT"
       }
     ],
     "sports": [
@@ -435,10 +435,10 @@
         "date": "Sun, 27 Sep 2026 07:00:00 GMT"
       },
       {
-        "title": "College football rankings: Updated Top 25 Polls after Miami, BYU, Kentucky, Ole Miss, LSU losses - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaEJPUkN3YjJkUHZRcE9wMk9sN013SWxoSG9Qd0dmVlR5T1A1eW1QM2pkaU8zOHQycDBzd3N5bEhWelFhQTlDM3Y2YWN4Qk1ySFdRLWxSV2FYbXR3UUl4dHZjLTBYZjRrRDBHamtjdkpwd1d3LUt5amN1NVBhNW8tc2NWdU1rUkFuTVNBU3FFSQ?oc=5",
+        "title": "College football Week 12: No AP Top 25 matchups but plenty at stake with playoff race heating up - FOX Sports",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORTRpa01tVkVnaDlpb1Y3UFJzVW9pUTZyYWpfeTNzV09uWHhaX29xRmk0WGNfUkllWTBIMS0wM2lSWTA5bGhoWThxbG5MUjhmckRvSEpMN1EwVnNCTmwyYlhCd29SMW81WFA1d0RFN1VXSUs0RUxIOERqOHd3RUlJWEl3ak1SeVphcFJvZDA4QU5GS1NVV0VYeU00VDB5eXBENDZjYl9nd1F5NmlMR2NZNkRrYlc0TzVIMVk0b01VZDZXVW5tSndQRlozazBjekk?oc=5",
         "source": "Google News",
-        "date": "Sun, 08 Nov 2026 08:00:00 GMT"
+        "date": "Wed, 18 Nov 2026 08:00:00 GMT"
       }
     ],
     "lastz": [
@@ -447,6 +447,18 @@
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YZDBXek9NSnI3bmF4eDBVT3dFdTRGWkRuQzAzTzJ3elItbVFOMlZPUnAwM2lQWGZtQVh2aDVpelEtT01BcHhxUkF3dXYycDc2UmNRamZoZFU1cnpwWlhDby04QmIwd0FwOGc?oc=5",
         "source": "Google News",
         "date": "Sun, 20 Dec 2026 08:00:00 GMT"
+      },
+      {
+        "title": "Last Z: Survival Shooter Codes (January 2027) - GamsGo",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qdmd1QmhocS1QVTVUcXl0Q1NaOUhyWC1vUFRmLVU3eFEtMHpXMFR0RVdVVEVKVXotRDVSRzJpZldWeGNfQ3d3R1pzaUNsOVAyN2Zob1otNkRicDRhVS1VeF9WYWRjNXFf?oc=5",
+        "source": "Google News",
+        "date": "Tue, 29 Dec 2026 08:00:00 GMT"
+      },
+      {
+        "title": "Operation Z-Day Codes (December 2026) - Beebom",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZblZKTjhNdF9UQk94SFFWdEZ2aEJKZkZKQ3RJcEw1OVcyOW5lYXJ6YU9RSFNDdTJXUUJSWXItYzVuVkI5U0Q2VXUwaFZ6UTNlYU1V0gFYQVVfeXFMUHhWWHdRRUJza2Vlc29UTWppTmJOcFctZURKeVhuN09od29XbHNFZ1gzd3kwMUVNWk1lVmpPejIwWFhub2h5ZkkxcjV3cklObU9GdGUxT2l4NQ?oc=5",
+        "source": "Google News",
+        "date": "Mon, 28 Dec 2026 06:04:35 GMT"
       },
       {
         "title": "ANANTA Codes 2027: Redeem Code Status and Launch Rewards - GamsGo",
@@ -467,52 +479,40 @@
         "date": "Mon, 14 Dec 2026 08:00:00 GMT"
       },
       {
-        "title": "Last Z: Survival Shooter Codes (January 2027) - GamsGo",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qdmd1QmhocS1QVTVUcXl0Q1NaOUhyWC1vUFRmLVU3eFEtMHpXMFR0RVdVVEVKVXotRDVSRzJpZldWeGNfQ3d3R1pzaUNsOVAyN2Zob1otNkRicDRhVS1VeF9WYWRjNXFf?oc=5",
+        "title": "Puzzles & Survival codes: December 2026 - Pocket Gamer",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XMjNacnVHMnowNGdBclloVjgtUHZ1ZXRIRWpVOVFvUzFNLTh0M0tBaDlUQjQ2NVhxLWg3X3RxV2paQmt5Z01KYV9BRTFodDlOY3pmdkFZNGUzXzBZcENIcA?oc=5",
         "source": "Google News",
-        "date": "Mon, 02 Nov 2026 08:00:00 GMT"
+        "date": "Sun, 20 Dec 2026 08:00:00 GMT"
+      },
+      {
+        "title": "Jujutsu Zero Codes (December 2026) - Beebom",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LYmNuWk5MVkZYbWlmUldCRlhpRlM3U0tVTVBsNTVaekF0YW9vMnktOFVxSHZwWGZMVVJaZnl3ZjcybWwtNTh1c2ZrcHozWG_SAVRBVV95cUxOcmFKdV9hVTh4NXRveDY1MUJ4RXc2ZFZsenlBYWZyUVBjZzZ4clhXd2p2bFlhZi03TTZHcnhKWFE4Yy1HTVhFbFhHUkpvRmNJSlpSYUQ?oc=5",
+        "source": "Google News",
+        "date": "Tue, 29 Dec 2026 11:57:39 GMT"
+      },
+      {
+        "title": "Free Fire Redeem Codes (January 2027): FF India & MAX Codes - GamsGo",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3OERCWV9TTE1udHlNREtBOGo0bFc2QTZnZndybENIOVpvU2Q5MEZ6ZGFxX2FnNmVTZFNWOENnRWJNZUV0bU1OaTBzVUlHU3NlRFdQR0hkNXI5LUFQUmc?oc=5",
+        "source": "Google News",
+        "date": "Tue, 29 Dec 2026 08:00:00 GMT"
+      },
+      {
+        "title": "Roblox Codes for All Top Experiences (October 2026) - Beebom",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yam9fSEN1cnc1MGh0T3RCMFNyZi03ZzlxbGJBTXJTMjg2TlUtRHdBWEhhbmYyczdVdmtwbWVSX1dYSl8xZHQ4NjRZdDhSdG5Sc0gtTm5R0gFbQVVfeXFMTW5tNXFNTkNDU0hHX0I4X2xLNjhrcGpBN05ZcXFuenBMRXlwbXc5WUhGTHl3N2RHdnF2cTFCeXlaT3pPRVBMakYwYVZTMGlTb1ZkakRUY1l3c0V6TQ?oc=5",
+        "source": "Google News",
+        "date": "Fri, 23 Oct 2026 07:00:00 GMT"
+      },
+      {
+        "title": "PUBG Mobile Redeem Codes (January 2027): 25 Codes to Try - GamsGo",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOU0k4bGFoUkhzSHlBQ3pzVGtCVktaVjRybXlQSnBNY1ZneTIzdnAxZTFVLUE5cEt6MThYVGd5QjcxV2V5ODd5dGxDQ3FHa0Z2YWtTQkIyQQ?oc=5",
+        "source": "Google News",
+        "date": "Tue, 29 Dec 2026 08:00:00 GMT"
       },
       {
         "title": "Last War Survival Codes (December 2026): Free Rewards Guide - GamsGo",
         "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UWU5YTm5JTVVkeU53U1FTcWJZQzhqS0pGeS1DTEw4TG5wdmg3RlhnZmZUbHVIQVBmZWRoeldHQ1c4STdzOHpnXzhqbU1xakRHSFpNekJBY21zcTNnckduYQ?oc=5",
         "source": "Google News",
         "date": "Tue, 03 Nov 2026 08:00:00 GMT"
-      },
-      {
-        "title": "Puzzles & Survival codes: December 2026 - Pocket Gamer",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XMjNacnVHMnowNGdBclloVjgtUHZ1ZXRIRWpVOVFvUzFNLTh0M0tBaDlUQjQ2NVhxLWg3X3RxV2paQmt5Z01KYV9BRTFodDlOY3pmdkFZNGUzXzBZcENIcA?oc=5",
-        "source": "Google News",
-        "date": "Sun, 20 Dec 2026 01:02:00 GMT"
-      },
-      {
-        "title": "VALORANT Map Pool 2026: Current Ranked Maps & Rotation - GamsGo",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11Q2Y4T0otVXJCeS1uZUlCaUFTMmRhNEJEM3FyYVdWSHhXT3Izam5BdnktOXduWkZSMm05MUltMC0xOTdOdTRjY3VYbzVBdnF2bF9BajhEQko?oc=5",
-        "source": "Google News",
-        "date": "Tue, 27 Oct 2026 07:00:00 GMT"
-      },
-      {
-        "title": "The Seven Deadly Sins: Origin Codes (January 2027) - GamsGo",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RN3UtM1RpVjFZNkxQYk1IRXZwZ0FVRWhqYUdrRXNtNWVTeWVIcElZcDdpeUlsNGZGeWxmanZZZkE4MXV5V1lEX1JDY0NBYmpYaEZab2ZZS3Z0Rjh1SG1LV2dBQW8xWjhva0pLUXZB?oc=5",
-        "source": "Google News",
-        "date": "Tue, 28 Jul 2026 07:25:06 GMT"
-      },
-      {
-        "title": "Free VP in Valorant (2026): 8 Ways to Earn and Save - GamsGo",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52bWhsVEVHWWZwQUVfX0VROGZReUhVOXRuaWF6V0wtOWppYlZMNVE2VmN5bXBvOUV0MUVVZEZzSXhOM0l2Zmlod3AxSUdqb2d0ajJrMTN4eGtQRzBw?oc=5",
-        "source": "Google News",
-        "date": "Wed, 21 Oct 2026 07:00:00 GMT"
-      },
-      {
-        "title": "Call of Duty: Modern Warfare 4 Release Date, Price and Requirements - GamsGo",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnM2RpZk9FR1AtenNvMzQ4dTZSeDVSZkxMUGNyU1p1NkI5SW1raUF4dGNlSVAxQWItU2s0YUFIUk0wWlFjWmhBb3BSSm05enA2NkVsZDNKNDNIUWRyOWJ3ZG8xUjZFSnJOM2Vpd2JYYUlzVHVwSTNmSnZ3?oc=5",
-        "source": "Google News",
-        "date": "Mon, 12 Oct 2026 07:00:00 GMT"
-      },
-      {
-        "title": "30 Best Free Games on Nintendo Switch (2026) - GamsGo",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yMHg5Y2VaMGt0ckJ5dzNUMzQ0TjlBNzhIRUx6OUIxRUpCZ3VLYUJSN3lLbHlseU8xTTBtVVpZYmFoR3NXMVhrT3NHVUZLRmlTOVR4SUJxajVtaDkzTlN0UDJmVEppZ09oMEZUR09VUQ?oc=5",
-        "source": "Google News",
-        "date": "Fri, 16 Oct 2026 08:44:48 GMT"
       }
     ]
   },
